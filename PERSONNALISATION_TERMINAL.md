@@ -203,6 +203,19 @@ Tu dois voir l'avatar à gauche, la bannière MEDOUNE à droite, puis le prompt 
 ╰─❯
 ```
 
+### Bonus : la commande `vie`
+
+« MEDOUNE » devient la première génération du Jeu de la vie de Conway, comme dans la bannière de mon profil GitHub.
+
+1. Copie [`scripts/vie.ps1`](./scripts/vie.ps1) dans le dossier de ton `$PROFILE`.
+2. Ajoute cette ligne dans `$PROFILE`, juste après `Show-Avatar` :
+
+```powershell
+if (Test-Path "$PSScriptRoot\vie.ps1") { . "$PSScriptRoot\vie.ps1" }
+```
+
+3. Rouvre un onglet et tape `vie` (une touche pour quitter), ou `vie -Fois 1` pour une seule boucle.
+
 ---
 
 ## 6. Comment ça marche (pour modifier plus tard)
