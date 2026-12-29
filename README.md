@@ -48,8 +48,8 @@ Le même avatar en pixels m'accueille à chaque ouverture de PowerShell. [Le gui
 <br />
 
 <p align="center">
-  <i>« Ndank-ndank mooy jàpp golo ci ñaay. »</i><br />
-  <sub>Proverbe wolof : c'est doucement, doucement qu'on attrape le singe dans la brousse.</sub>
+  <i>🦁 « Gaynde Njaay, mbarawàcc ! »</i><br />
+  <sub>La formule wolof qui salue le lion, depuis le pays des Lions de la Teranga.</sub>
 </p>
 
 <p align="center">
