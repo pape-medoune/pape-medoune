@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/carte.svg" width="820" alt="Mouhamedoune FALL, Développeur Full-Stack Web &amp; Mobile : avatar en pixels, MEDOUNE animé par le Jeu de la vie de Conway et carte whoami" />
+  <img src="./assets/carte.svg" width="820" alt="Mouhamedoune FALL, Développeur Full-Stack Web &amp; Mobile, Ingénieur Logiciel &amp; DevOps chez Marketing SAMBE et ElectroQC Longueuil" />
 </p>
 
 <p align="center">
