@@ -1,13 +1,14 @@
-<p align="center"> <img height="40" src="https://komarev.com/ghpvc/?username=pape-medoune&label=Vues%20du%20profil&color=8E0E8E&style=for-the-badge" alt="pape-medoune" /> </p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:8E0E8E,100:36BCF7&text=Mouhamedoune%20FALL&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=D%C3%A9veloppeur%20Full-Stack%20Web%20%26amp%3B%20Mobile&descSize=18&descAlignY=58" alt="Mouhamedoune FALL" />
+  <a href="https://game-of-life-by-mouhamedoune.netlify.app/"><img src="./assets/vie.svg" width="820" alt="MEDOUNE évolue selon le Jeu de la vie de Conway, puis revient à son état de départ" /></a>
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Salut%2C+moi+c%27est+Mouhamedoune;D%C3%A9veloppeur+Full-Stack+Web+%26+Mobile;Passionn%C3%A9+de+code+propre+et+d%27API+robustes;J%27apprends%2C+je+construis%2C+je+partage" alt="Typing SVG" />
-  </a>
+  <b>Mon nom est la première génération, les règles de Conway font le reste.</b><br />
+  <sub><a href="https://game-of-life-by-mouhamedoune.netlify.app/">Joue avec ma version en React</a> · <a href="./scripts/vie.py">Lis le script qui génère cette image</a></sub>
+</p>
+
+<p align="center">
+  <img src="./assets/whoami.svg" width="820" alt="Avatar ASCII de pape-medoune et carte whoami : Mouhamedoune FALL, Développeur Full-Stack Web & Mobile" />
 </p>
 
 <p align="center">
@@ -17,81 +18,40 @@
   <img src="https://img.shields.io/badge/Dakar%2C%20S%C3%A9n%C3%A9gal-36BCF7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Dakar, Sénégal" />
 </p>
 
+<details>
+<summary><code>$ git log --stat</code> : mes statistiques GitHub</summary>
 <br />
 
 <p align="center">
-  <img src="./assets/whoami.svg" width="820" alt="Avatar ASCII de pape-medoune et carte whoami" />
-</p>
-
----
-
-## 🛠️ Stack technique
-
-<table>
-  <tr>
-    <td align="center" width="150"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,spring,java,graphql&perline=10" alt="Backend" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,html,css,tailwind&perline=10" alt="Frontend" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=flutter,dart&perline=10" alt="Mobile" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Données</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb&perline=10" alt="Bases de données" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>DevOps & CI/CD</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,gitlab,githubactions,linux,nginx,bash&perline=10" alt="DevOps" /><br />
-      <img src="https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD" />
-      <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
-      <img src="https://img.shields.io/badge/D%C3%A9ploiement_automatis%C3%A9-8E0E8E?style=flat-square&logo=rocket&logoColor=white" alt="Déploiement automatisé" />
-      <img src="https://img.shields.io/badge/Redis_cache_%26_queues-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis cache et queues" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Outils & méthodes</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,jira,postman,vscode&perline=10" alt="Outils" /><br />
-      <img src="https://img.shields.io/badge/Agile_%2F_Scrum-36BCF7?style=flat-square&logo=scrumalliance&logoColor=white" alt="Agile / Scrum" />
-      <img src="https://img.shields.io/badge/Taiga-4DC8A8?style=flat-square&logo=taiga&logoColor=white" alt="Taiga" />
-      <img src="https://img.shields.io/badge/Code_review-24292E?style=flat-square&logo=github&logoColor=white" alt="Code review" />
-      <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Sécurité</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Keycloak_SSO-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak" />
-      <img src="https://img.shields.io/badge/OAuth2-EB5424?style=flat-square&logo=auth0&logoColor=white" alt="OAuth2" />
-      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-      <img src="https://img.shields.io/badge/RGPD-36BCF7?style=flat-square" alt="RGPD" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pape-medoune&theme=blueberry" alt="Profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pape-medoune&theme=blueberry" alt="Détails du profil" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pape-medoune&theme=blueberry" alt="Stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pape-medoune&theme=blueberry" alt="Most commit language" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pape-medoune&theme=blueberry" alt="Statistiques" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pape-medoune&theme=blueberry" alt="Langages les plus utilisés" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=pape-medoune&theme=blueberry&hide_border=true&mode=weekly" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=pape-medoune&theme=blueberry&hide_border=true&mode=weekly" alt="Série de contributions GitHub" />
+</p>
+
+</details>
+
+<details>
+<summary><code>PS&gt; notepad $PROFILE</code> : mon terminal, à refaire chez toi</summary>
+<br />
+
+Le même avatar en pixels m'accueille à chaque ouverture de PowerShell. [Le guide complet est ici](./PERSONNALISATION_TERMINAL.md).
+
+</details>
+
+<br />
+
+<p align="center">
+  <i>« Ndank-ndank mooy jàpp golo ci ñaay. »</i><br />
+  <sub>Proverbe wolof : c'est doucement, doucement qu'on attrape le singe dans la brousse.</sub>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:36BCF7,100:8E0E8E&section=footer" alt="footer" />
+  <img src="https://komarev.com/ghpvc/?username=pape-medoune&label=Vues%20du%20profil&color=8E0E8E&style=for-the-badge" alt="Vues du profil" />
 </p>
