@@ -1,14 +1,5 @@
 <p align="center">
-  <a href="https://game-of-life-by-mouhamedoune.netlify.app/"><img src="./assets/vie.svg" width="820" alt="MEDOUNE évolue selon le Jeu de la vie de Conway, puis revient à son état de départ" /></a>
-</p>
-
-<p align="center">
-  <b>Mon nom est la première génération, les règles de Conway font le reste.</b><br />
-  <sub><a href="https://game-of-life-by-mouhamedoune.netlify.app/">Joue avec ma version en React</a> · <a href="./scripts/vie.py">Lis le script qui génère cette image</a></sub>
-</p>
-
-<p align="center">
-  <img src="./assets/whoami.svg" width="820" alt="Avatar ASCII de pape-medoune et carte whoami : Mouhamedoune FALL, Développeur Full-Stack Web & Mobile" />
+  <img src="./assets/carte.svg" width="820" alt="Mouhamedoune FALL, Développeur Full-Stack Web &amp; Mobile : avatar en pixels, MEDOUNE animé par le Jeu de la vie de Conway et carte whoami" />
 </p>
 
 <p align="center">
@@ -34,14 +25,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=pape-medoune&theme=blueberry&hide_border=true&mode=weekly" alt="Série de contributions GitHub" />
 </p>
-
-</details>
-
-<details>
-<summary><code>PS&gt; notepad $PROFILE</code> : mon terminal, à refaire chez toi</summary>
-<br />
-
-Le même avatar en pixels m'accueille à chaque ouverture de PowerShell. [Le guide complet est ici](./PERSONNALISATION_TERMINAL.md).
 
 </details>
 
